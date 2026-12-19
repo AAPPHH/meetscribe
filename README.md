@@ -139,6 +139,6 @@ A single measurement on one machine (Intel Core Ultra 7 258V), not a benchmark. 
 
 ## License
 
-GPL-3.0-or-later, see [LICENSE](LICENSE).
+AGPL-3.0-or-later, see [LICENSE](LICENSE).
 
 Copyright (C) 2026 John Francis Hamelmann
